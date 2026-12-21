@@ -7,7 +7,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1420);--panel:light-dark(#f4f6fb,#172033);--panel2:light-dark(#e9edf6,#1e2a42);--line:light-dark(#d6dcea,#2b3958);--ink:light-dark(#14213d,#e8edf7);--mute:light-dark(#55607a,#9fabc6);--cy:light-dark(#1d4ed8,#7aa2ff);--red:#d7263d;--amb:light-dark(#b7791f,#ffcf5a);--grn:light-dark(#15803d,#4ade80);--hl:light-dark(#fff3a3,#5a4b00)}
+:root,:root[data-theme],html,body{color-scheme:light!important}
+:root{--bg:#ffffff;--panel:#f4f6fb;--panel2:#e9edf6;--line:#d6dcea;--ink:#14213d;--mute:#55607a;--cy:#1d4ed8;--red:#d7263d;--amb:#b7791f;--grn:#15803d;--hl:#fff3a3}
+html{background:#ffffff}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.disp{font-family:"Newsreader","IBM Plex Sans Arabic",serif;line-height:1.1;margin:0}
@@ -121,6 +123,12 @@ input.ans{font:inherit;font-size:16px;min-height:44px;width:220px;background:var
 .ctabs button.on{background:var(--grn);border-color:var(--grn);color:#fff}
 .ctabs button b{font-family:"Newsreader";margin-inline-end:6px}
 .cpanel{display:none}.cpanel.on{display:block}
+#chapters .file{display:block;margin:0}
+#chapters .file>b{display:block;margin:14px 0 6px;font-size:16px}
+#chapters .file ol{list-style:none;padding:0;margin:6px 0 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;counter-reset:ci}
+#chapters .file ol>li{counter-increment:ci;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+#chapters .file ol>li::before{content:counter(ci);font-family:"Newsreader";font-weight:700;color:var(--red);margin-inline-end:8px}
+#chapters .file ol>li .ar{margin-top:4px}
 .go{margin:12px 0 0;font-size:14px}.go a{font-weight:600}
 #todo{padding:36px 0;border-bottom:1px solid var(--line)}
 .tbar{display:flex;align-items:center;gap:12px;margin:10px 0 16px}.tbar .bar{flex:1;height:10px;background:var(--panel2);border-radius:5px;overflow:hidden}.tbar .bar span{display:block;height:100%;background:var(--grn);width:0;transition:width .3s}.tbar b{font-family:"Newsreader";font-size:20px}
