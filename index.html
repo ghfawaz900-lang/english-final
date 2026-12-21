@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic Writing Final</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1420);--panel:light-dark(#f4f6fb,#172033);--panel2:light-dark(#e9edf6,#1e2a42);--line:light-dark(#d6dcea,#2b3958);--ink:light-dark(#14213d,#e8edf7);--mute:light-dark(#55607a,#9fabc6);--cy:light-dark(#1d4ed8,#7aa2ff);--red:#d7263d;--amb:light-dark(#b7791f,#ffcf5a);--grn:light-dark(#15803d,#4ade80);--hl:light-dark(#fff3a3,#5a4b00)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Newsreader","IBM Plex Sans Arabic",serif;line-height:1.1;margin:0}
+.ar{direction:rtl;text-align:right}
+a{color:var(--cy)}[id]{scroll-margin-top:76px}
+button{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--cy)}button:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.logo{font-family:"Newsreader";font-weight:700;font-size:20px;white-space:nowrap}.logo b{color:var(--red)}
+.links{display:flex;gap:4px;flex:1;align-items:center;flex-wrap:wrap}
+.links>a{color:var(--mute);text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px}
+.dd{position:relative}.dd summary{list-style:none;cursor:pointer;color:var(--mute);padding:8px 10px;border-radius:8px;font-size:14px;white-space:nowrap}.dd summary::-webkit-details-marker{display:none}.dd summary:hover,.dd[open] summary{color:var(--ink);background:var(--panel)}
+.menu{position:absolute;top:calc(100% + 6px);left:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:250px;display:grid;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.12)}.menu a{padding:10px 12px;color:var(--ink);text-decoration:none;border-radius:8px;font-size:14px}.menu a:hover{background:var(--panel)}
+.xp{font-family:"Newsreader";border:1px solid var(--line);padding:6px 12px;border-radius:20px;white-space:nowrap}.xp b{color:var(--red)}
+</style>
+<nav><div class="wrap">
+<span class="logo">GENG <b>1323</b></span>
+<div class="links">
+<a href="#chapters" style="color:var(--grn);font-weight:600">📂 Chapters</a>
+<a href="#todo" style="color:var(--grn);font-weight:600">✅ To-do</a>
+<details class="dd"><summary>Q1 · Features ▾</summary><div class="menu"><a href="#q1a">A · Characteristics</a><a href="#q1b">B · True or false</a><a href="#q1c">C · Best answer</a><a href="#q1d">D · Abbreviations</a></div></details>
+<details class="dd"><summary>Q2 · Editing ▾</summary><div class="menu"><a href="#q2a">A · Effective questions</a><a href="#q2b">B · Title case</a><a href="#q2c">C · Rewrite in academic style</a><a href="#q2d">D · Find the mistake</a><a href="#q2e">E · Concise phrases</a></div></details>
+<details class="dd"><summary>Q3 · Essay ▾</summary><div class="menu"><a href="#q3learn">How to write it</a><a href="#q3order">▶ Order the essay</a><a href="#q3practice">✍️ Practice essay</a></div></details>
+<details class="dd"><summary>Extras ▾</summary><div class="menu"><a href="#ex-tr">Transition words</a><a href="#ex-verbs">Academic verbs</a><a href="#ex-avoid">Words to avoid</a></div></details>
+<a href="#finish">Finish</a></div>
+<span class="xp">XP <b id="xp">0</b></span>
+</div></nav>
+
+<style>
+.hero{border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:clamp(36px,5vw,52px)}.hero h1 span{color:var(--red);text-decoration:underline wavy var(--red);text-underline-offset:8px;text-decoration-thickness:2px}
+.hero .sub{color:var(--mute);margin:14px 0 4px;font-size:17px}.hero .ar{font-size:18px;color:var(--ink)}
+.paper{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.paper h3{font-size:22px;margin-bottom:12px}
+.qrow{display:grid;grid-template-columns:52px minmax(0,1fr) 54px;gap:10px;align-items:center;margin:10px 0}
+.qrow .tag{font-family:"Newsreader";font-weight:700;font-size:20px}
+.qrow .bar{height:30px;border-radius:6px;background:var(--panel2);overflow:hidden}.qrow .bar span{display:flex;align-items:center;height:100%;padding:0 10px;font-size:13px;color:#fff;white-space:nowrap}
+.qrow .m{font-family:"Newsreader";font-size:20px;text-align:right}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Academic Writing <span>Final</span></h1>
+<p class="sub">GENG 1323 · Built from the instructor's «Final Exam Revision» file and course materials</p>
+<p class="sub ar">كل سؤال في الاختبار له قسم هنا: شرح سهل بالعربي والإنجليزي، تمارين تفاعلية، وأجوبة نموذجية.</p>
+</div>
+<div class="paper" aria-label="Exam blueprint">
+<h3>Exam blueprint · 40 marks</h3>
+<div class="qrow"><span class="tag">Q1</span><div class="bar"><span style="width:86.7%;background:#1d4ed8">Features: explain · T/F · MCQ · abbreviations</span></div><span class="m">13</span></div>
+<div class="qrow"><span class="tag">Q2</span><div class="bar"><span style="width:80%;background:#14213d">Editing: questions · titles · rewrite · errors</span></div><span class="m">12</span></div>
+<div class="qrow"><span class="tag">Q3</span><div class="bar"><span style="width:100%;background:#d7263d">Summary + synthesis + position essay</span></div><span class="m">15</span></div>
+<p class="ar" style="margin:12px 0 0;color:var(--mute)">المقال (Q3) لحاله تقريباً ثلث الدرجة، فلا تتركه لآخر شي.</p>
+</div>
+</div></header>
+
+<style>
+section.stage{padding:44px 0;border-bottom:1px solid var(--line)}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.shead small{font-family:"Newsreader";color:var(--red);font-size:16px;display:block;margin-bottom:6px;font-weight:700}
+.shead h2{font-size:clamp(30px,4vw,44px)}.shead .ar{font-size:19px;color:var(--mute)}
+.badge{font-size:14px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);color:var(--mute)}.badge.on{border-color:var(--grn);color:var(--grn)}
+.story{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:18px}.story p{margin:4px 0}
+h3.part{font-size:24px;margin:28px 0 12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h3.part i{font-style:normal;color:var(--red);font-size:13px;border:1.5px solid var(--red);border-radius:6px;padding:2px 8px;font-family:"IBM Plex Sans Arabic"}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.term h4{font-family:"Newsreader";font-size:21px;margin:0 0 6px;color:var(--cy)}
+.term .en{margin:0;font-size:15px}.term .ar{margin:6px 0 0;font-size:16px}
+.term .ex{margin:10px 0 0;font-size:14px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px}
+.game{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:12px}
+.ghud{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:14px;color:var(--mute)}
+.gbar{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden;margin-bottom:14px}.gbar span{display:block;height:100%;background:var(--cy);width:0;transition:width .3s}
+.qbox{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:17px}.qbox .ar{font-size:16px;color:var(--mute);margin-top:6px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:12px}.opts button{text-align:start}
+.ok{background:color-mix(in srgb,var(--grn) 14%,transparent)!important;border-color:var(--grn)!important;color:var(--grn)!important}
+.bad{background:color-mix(in srgb,var(--red) 12%,transparent)!important;border-color:var(--red)!important;color:var(--red)!important}
+.fb{margin:10px 0 0;min-height:1.6em;font-size:15px}.fb.g{color:var(--grn)}.fb.r{color:var(--red)}
+.traps{background:var(--hl);border-radius:14px;padding:14px 18px;margin-top:22px}
+.traps h4{margin:0 0 6px;font-family:"Newsreader";font-size:20px}.traps ul{margin:0;padding-inline-start:20px}.traps li{margin:4px 0}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+.slot{border:1px dashed var(--line);border-radius:10px;min-height:64px;padding:8px;font-size:14px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mute)}
+.slot.f{border-style:solid;border-color:var(--grn);color:var(--grn)}
+.pool{display:flex;flex-wrap:wrap;gap:8px}
+.won{text-align:center;padding:10px}.won .disp{font-size:26px;color:var(--grn)}
+table.log{width:100%;border-collapse:collapse;font-size:15px;margin-top:10px}table.log th,table.log td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}table.log th{background:var(--panel2);font-weight:500}
+.wq{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:12px}
+.wq .tag{font-family:"Newsreader";color:var(--red);font-size:15px;font-weight:700}.wq .qq{font-size:17px;margin:6px 0 4px}
+.wq textarea{width:100%;min-height:90px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:10px}
+.model{display:none;margin-top:12px;border:1px solid var(--grn);background:color-mix(in srgb,var(--grn) 7%,transparent);border-radius:12px;padding:12px 14px}.model.on{display:block}.model .en{font-size:16px;margin:0 0 4px}
+.model .keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.model .keys span{font-size:13px;border:1px solid var(--grn);color:var(--grn);border-radius:20px;padding:2px 10px}
+input.ans{font:inherit;font-size:16px;min-height:44px;width:220px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.crow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.txt{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--cy);border-radius:0;padding:12px 16px;margin:10px 0;font-family:"Newsreader";font-size:18px;line-height:1.6}
+.src{font-size:13px;color:var(--grn);font-family:"IBM Plex Sans Arabic";font-weight:500;border:1px solid var(--grn);border-radius:20px;padding:2px 10px}
+.file{background:var(--bg);border:1px solid var(--line);border-inline-start:4px solid var(--grn);border-radius:12px;padding:14px 18px;margin:0}
+.file h5{margin:0 0 8px;font-size:16px;color:var(--grn)}
+.file ol,.file ul{margin:6px 0;padding-inline-start:22px}.file li{margin:8px 0}
+.file li .ar{font-size:15px;color:var(--mute)}
+.file .ex{font-family:"Newsreader";font-size:17px;border-inline-start:3px solid var(--line);padding-inline-start:10px;margin:6px 0}
+#chapters{padding:36px 0;border-bottom:1px solid var(--line);background:var(--panel)}
+.ctabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.ctabs button{font-size:14px;padding:8px 12px;min-height:40px;background:var(--bg)}
+.ctabs button.on{background:var(--grn);border-color:var(--grn);color:#fff}
+.ctabs button b{font-family:"Newsreader";margin-inline-end:6px}
+.cpanel{display:none}.cpanel.on{display:block}
+.go{margin:12px 0 0;font-size:14px}.go a{font-weight:600}
+#todo{padding:36px 0;border-bottom:1px solid var(--line)}
+.tbar{display:flex;align-items:center;gap:12px;margin:10px 0 16px}.tbar .bar{flex:1;height:10px;background:var(--panel2);border-radius:5px;overflow:hidden}.tbar .bar span{display:block;height:100%;background:var(--grn);width:0;transition:width .3s}.tbar b{font-family:"Newsreader";font-size:20px}
+.titem{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.titem input{width:22px;height:22px;margin-top:3px;accent-color:var(--grn)}
+.titem.done{border-color:var(--grn);background:color-mix(in srgb,var(--grn) 8%,transparent)}
+.titem.done .tt{text-decoration:line-through;color:var(--mute)}
+.tt{font-weight:600}.tq{font-size:14px;color:var(--red);margin:2px 0}.tq b{font-family:"Newsreader"}
+.titem ul{margin:4px 0 0;padding-inline-start:20px;font-size:15px}.titem button{min-height:34px;padding:4px 10px;font-size:13px;margin-top:6px}
+</style>
+
+<section id="chapters"><div class="wrap">
+<div class="shead"><div><small>📂 THE CHAPTERS IN THE EXAM</small><h2>Course files explained</h2><div class="ar">كل شابتر جا منه الاختبار في خانة لحاله. اضغط على الشابتر عشان يطلع شرحه من الملف نفسه.</div></div></div>
+<div class="ctabs" id="ctabs"></div>
+
+<div class="cpanel" data-c="1"><div class="file"><h5>1 · What is Academic Writing?</h5>
+<p style="margin:0">Academic writing is a formal style used in universities and scholarly publications. It follows the normal writing process but has special conventions for content, structure and style.</p><p class="ar" style="margin:4px 0 8px">أسلوب رسمي في الجامعات والأبحاث، له قواعد خاصة في المحتوى والتنظيم والأسلوب.</p>
+<b>I. Academic writing IS · هي:</b><ol>
+<li><b>Formal and unbiased</b>: impartial, based on evidence not the author's ideas; every claim supported; no slang, contractions, clichés.<div class="ar">رسمية ومحايدة: مبنية على أدلة، بدون عامية ولا اختصارات.</div><div class="ex">Also, a lot of the findings are a little unreliable. → Moreover, many of the findings are somewhat unreliable.</div></li>
+<li><b>Clear and precise</b>: specific words, no vague language; avoid hedging like «perhaps».<div class="ar">واضحة ودقيقة: كلمات محددة، وبدون perhaps.</div><div class="ex">People have been interested in this thing for a long time. → Researchers have been interested in this phenomenon for at least 10 years.<br>This could perhaps suggest that… → This suggests that…</div></li>
+<li><b>Focused and well structured</b>: clear purpose and research question; only relevant information; paragraph purpose → evidence → transitions.<div class="ar">مركّزة ومنظمة: هدف واضح، معلومات لها علاقة بس، ثم دليل وكلمات ربط.</div></li>
+<li><b>Well sourced</b>: uses credible sources and always cites them (in-text + reference list). CRAAP test (2004, California State University): Currency, Relevance, Authority, Accuracy, Purpose. Wikipedia: background only, citing it is discouraged. Styles: APA, MLA, Chicago.<div class="ar">مصادر موثوقة مع توثيق. CRAAP = الحداثة، الصلة، المرجعية، الدقة، الغرض.</div><div class="ex">In-text: (Smith, 2019) · Reference: Smith, J. (2019). Statistical analysis methods (2nd ed.). New York, NY: Norton.</div></li>
+<li><b>Correct and consistent</b>: same rules for numbers, abbreviations, verb tenses, capitalization, US English. Simple past to report studies.<div class="ar">نفس القواعد طول النص. الماضي البسيط لنقل الدراسات.</div></li></ol>
+<b>II. Academic writing is NOT · ليست:</b><ol>
+<li><b>Personal</b>: never «you» (use «one»); avoid «In my opinion / I think» except when stating your position.<div class="ar">مو شخصية: بدون you، وبدون I think إلا في رأيك.</div><div class="ex">As a teacher, you must treat your students fairly. → Teachers must treat their students fairly.</div></li>
+<li><b>Long-winded</b>: be concise; clear pronouns; no redundancy; one-word verbs instead of phrasal verbs.<div class="ar">مو مطوّلة: مختصرة، والضمائر واضحة، بدون تكرار.</div><div class="ex">…it was checked… → …the test was checked…<br>carried on in the year 2018 → continued in 2018</div></li>
+<li><b>Emotive and grandiose</b>: no emotion or exaggerated claims.<div class="ar">مو عاطفية ولا مبالغ فيها.</div><div class="ex">Charles Dickens is the greatest writer… → Charles Dickens is one of the best-known writers of the Victorian period…</div></li></ol>
+<p class="go ar">🎮 بيجي في: <a href="#q1a">Q1-A</a> · <a href="#q1b">Q1-B</a> · <a href="#q2c">Q2-C</a> · <a href="#q2e">Q2-E</a></p></div></div>
+
+<div class="cpanel" data-c="2"><div class="file"><h5>2 · Assessing sources</h5>
+<b>7 questions to ask about any source · 7 أسئلة:</b><ol>
+<li>Is the website reputable (e.g., «.ac.» in the URL)?<div class="ar">هل الموقع موثوق؟</div></li>
+<li>Are the author's name and year of publication provided?<div class="ar">فيه اسم الكاتب والسنة؟</div></li>
+<li>Is the text peer-reviewed?<div class="ar">هل راجعه خبراء قبل النشر؟</div></li>
+<li>Is there a reference list?<div class="ar">فيه قائمة مراجع؟</div></li>
+<li>Is the language objective or emotional?<div class="ar">اللغة موضوعية ولا عاطفية؟</div></li>
+<li>Is the language academic (no abbreviations, etc.)?<div class="ar">اللغة أكاديمية؟</div></li>
+<li>Are there errors (wrong information, spelling, grammar)?<div class="ar">فيه أخطاء؟</div></li></ol>
+<b>Doubtful sources · المصادر المشكوك فيها:</b><ol>
+<li>Verify what you find with other reliable sites. If a credible site contradicts it, more research may be needed.<div class="ar">تأكد من المعلومة من مواقع موثوقة ثانية.</div></li>
+<li>Use Wikipedia, blogs, forums and chat rooms only to jump-start research, not as sources. On social media, know more about a user than their username.<div class="ar">ويكيبيديا والمدونات والمنتديات بس بداية للبحث، مو مصدر.</div></li></ol>
+<p class="go ar">🎮 بيجي في: <a href="#q1b">Q1-B</a> · <a href="#q1c">Q1-C</a></p></div></div>
+
+<div class="cpanel" data-c="3"><div class="file"><h5>3 · Effective &amp; Ineffective Questions</h5>
+<div style="overflow-x:auto"><table class="log"><tr><th>❌ Ineffective (IS)</th><th>✅ Effective (ES)</th></tr>
+<tr><td>Simple answer: one word, a number or a list</td><td>No simple answer: open-ended, cause/effect</td></tr>
+<tr><td>Cannot be answered (information not accessible)</td><td>Researchable with research, facts and data</td></tr>
+<tr><td>Only answered with an opinion</td><td>Opens the door to other research</td></tr>
+<tr><td>Begins with who, when, where, how much, how many</td><td>Begins with how, why, what</td></tr>
+<tr><td>Fails the «so what?» test</td><td>Passes the «so what?» test</td></tr></table></div>
+<b style="display:block;margin-top:10px">Examples from the file · أمثلة الملف:</b><ol>
+<li>✗ What effect does social media have on people's minds? <div class="ar">عام: أي سوشال؟ أي ناس؟</div>✓ What effect does daily use of Twitter have on the attention span of under-16s?</li>
+<li>✗ Why is there a housing crisis in the Netherlands? <div class="ar">why هنا مو مركّزة.</div>✓ What impact have university internationalization policies had on the availability and affordability of housing in the Netherlands?</li>
+<li>✗ Does the US or the UK have a better healthcare system? <div class="ar">better = رأي.</div>✓ How do the US and the UK compare in health outcomes and patient satisfaction among low-income people with chronic illnesses?</li>
+<li>✗ How is race represented in Shakespeare's Othello? <div class="ar">مو جديد، مجاوب عليه كثير.</div>✓ How have modern adaptations of Othello dealt with the theme of racism through casting, staging and allusion to contemporary events?</li>
+<li>✗ How can careless driving be prevented? <div class="ar">يطلب حل جاهز.</div>✓ What effect do different legal approaches have on the number of people who drive carelessly in Holland and Spain?</li></ol>
+<b>From topic to question · من موضوع لسؤال:</b><div class="ex">Homelessness → What can be done to help the homeless find permanent residences?<br>Pets → How effective is pet therapy among the elderly?<br>Obesity → What solutions have been put forth to help solve the obesity crisis in the Middle East?<br>Video games → Are children who play video games more likely to be violent?</div>
+<p class="go ar">🎮 بيجي في: <a href="#q2a">Q2-A</a></p></div></div>
+
+<div class="cpanel" data-c="4"><div class="file"><h5>4 · Title Case Capitalization (APA)</h5>
+<p style="margin:0">In title case, major words are capitalized and most minor words are lowercase.</p><p class="ar" style="margin:4px 0 8px">الكلمات الأساسية تتكبّر، والصغيرة غالباً لا.</p>
+<ol><li><b>Major words</b>: nouns, verbs (including linking verbs like is/are), adjectives, adverbs, pronouns, and all words of four letters or more.<div class="ar">الأسماء والأفعال (حتى is) والصفات والظروف والضمائر، وأي كلمة 4 حروف أو أكثر.</div></li>
+<li><b>Minor words</b>: short (3 letters or fewer) conjunctions, short prepositions, and all articles.<div class="ar">أدوات الربط وحروف الجر القصيرة (3 حروف أو أقل) و a/an/the.</div></li>
+<li><b>Always capitalize</b>: the first word of the title or subtitle (even «The» or «A») · the first word after a colon or dash · both parts of hyphenated major words (Self-Report) · words of 4+ letters (With, Between, From).<div class="ar">كبّر دايماً: أول كلمة، أول كلمة بعد :، الجزئين في الكلمة اللي فيها شرطة.</div></li>
+<li><b>Lowercase</b>: and, as, but, for, if, nor, or, so, yet · a, an, the · as, at, by, for, in, of, off, on, per, to, up, via.<div class="ar">صغّر هذي إلا لو كانت أول كلمة أو بعد :</div></li></ol>
+<div class="ex">Train Your Mind for Peak Performance: A Science-Based Approach for Achieving Your Goals</div>
+<p class="go ar">🎮 بيجي في: <a href="#q2b">Q2-B</a></p></div></div>
+
+<div class="cpanel" data-c="5"><div class="file"><h5>5 · Summarizing and Paraphrasing</h5><ol>
+<li><b>Summarising</b> reduces information to a suitable length. <b>Paraphrasing</b> changes the wording so it is significantly different, without changing the meaning. Both are needed to avoid plagiarism.<div class="ar">التلخيص = تقصّر. إعادة الصياغة = تغيّر الكلمات بنفس المعنى.</div></li>
+<li>A summary focuses on the main ideas and excludes examples or supporting information.<div class="ar">الملخص = الأفكار الرئيسية بدون أمثلة.</div></li>
+<li>An effective paraphrase: different structure · mainly different vocabulary · same meaning · keeps common phrases (e.g., «Industrial Revolution»).<div class="ar">تركيب مختلف، كلمات مختلفة، نفس المعنى.</div><div class="ex">There has been much debate about the reasons for the Industrial Revolution happening in eighteenth-century Britain, rather than in France or Germany. → Why the Industrial Revolution occurred in Britain in the eighteenth century, instead of on the continent, has been the subject of considerable discussion.</div></li></ol>
+<p class="ar" style="margin:10px 0 4px"><b>▶ رتّب مراحل كتابة الملخص من 1 إلى 5:</b></p><div class="game" id="g3st" style="margin-top:0"></div>
+<p class="go ar">🎮 بيجي في: <a href="#q3learn">Q3</a></p></div></div>
+
+<div class="cpanel" data-c="6"><div class="file"><h5>6 · Summary Rules</h5><ol>
+<li>Summary = a short account of the central ideas of a text.<div class="ar">وصف قصير للأفكار الأساسية.</div></li>
+<li>Not a place for opinions, background knowledge or personal information.<div class="ar">بدون رأي ولا معلومات من برّا ولا معلومات شخصية.</div></li>
+<li>How: read the text · don't let big words scare you · ask «What was this text about?»<div class="ar">اقرأ، لا تخاف من الكلمات الصعبة، اسأل: وش يتكلم عنه؟</div></li>
+<li>Your answer: a complete sentence or two · main point and key ideas · your own words · not just a word or two.<div class="ar">جملة أو جملتين كاملة، بكلامك.</div></li>
+<li>Ask: «Do you need this information to understand the text?» If yes, include it in your own words.<div class="ar">أحتاج هالمعلومة عشان أفهم؟ لو إيه حطها.</div></li>
+<li><b>Main idea</b> = what the text is about · <b>Key points</b> = support the main idea · <b>Supporting details</b> = develop the key points. Include only main idea + key points.<div class="ar">الفكرة الرئيسية + النقاط المهمة بس.</div><div class="ex">✗ This text is about pennies. (too short)<br>✗ The 1943 copper penny is worth a lot of money. Copper was hard to get… (too much)<br>✓ This text is about two very rare and valuable pennies: the 1943 copper penny and the 1955 double die penny.</div></li></ol>
+<p class="go ar">🎮 بيجي في: <a href="#q3learn">Q3</a> · <a href="#q1b">Q1-B</a></p></div></div>
+
+<div class="cpanel" data-c="7"><div class="file"><h5>7 · Transition Words</h5><ol>
+<li>Usually at the start of a new sentence or clause, followed by a comma; they show how it relates to the previous one.<div class="ar">غالباً أول الجملة وبعدها فاصلة.</div><div class="ex">…between these variables. Nevertheless, it has been argued that a relationship does exist.</div></li>
+<li>They can also appear in the middle of a clause; place them correctly.<div class="ar">ممكن تجي في نص الجملة.</div><div class="ex">It has nevertheless been argued that a relationship does exist.</div></li>
+<li>Without them the relationship between events is unclear; adding them makes the text smoother.<div class="ar">بدونها العلاقة مو واضحة.</div><div class="ex">Germany invaded Poland on September 1, 1939. Consequently, France and the United Kingdom declared war on Germany. The Soviet Union initially worked with Germany in order to partition Poland. However, Germany invaded the Soviet Union in 1941.</div></li>
+<li>Do not overuse them: too many slow the text and make it repetitive. Solution: simplify.<div class="ar">لا تكثر منها. الحل: بسّط.</div><div class="ex">The first and third experiments yielded positive results, while the outcomes of the second and fourth experiments were negative.</div></li></ol>
+<p class="go ar">🎮 بيجي في: <a href="#q1b">Q1-B</a> · <a href="#q3learn">Q3</a> · <a href="#ex-tr">Extras</a></p></div></div>
+
+<div class="cpanel" data-c="8"><div class="file"><h5>8 · Abbreviations (14)</h5><div style="overflow-x:auto"><table class="log"><tr><th>Meaning</th><th>Abbreviation</th><th>المعنى</th></tr>
+<tr><td>Bachelor of Arts</td><td><b>BA</b></td><td class="ar">بكالوريوس آداب</td></tr><tr><td>Bachelor of Science</td><td><b>BSc</b></td><td class="ar">بكالوريوس علوم</td></tr><tr><td>Curriculum Vitae</td><td><b>CV</b></td><td class="ar">سيرة ذاتية</td></tr><tr><td>Higher Education</td><td><b>HE</b></td><td class="ar">تعليم عالي</td></tr><tr><td>For example</td><td><b>e.g.</b></td><td class="ar">مثلاً</td></tr><tr><td>And other (authors)</td><td><b>et al.</b></td><td class="ar">وآخرون</td></tr><tr><td>et cetera</td><td><b>etc.</b></td><td class="ar">وغيرها</td></tr><tr><td>Figure</td><td><b>Fig.</b></td><td class="ar">شكل</td></tr><tr><td>In the same place</td><td><b>ibid.</b></td><td class="ar">نفس المصدر</td></tr><tr><td>That is</td><td><b>i.e.</b></td><td class="ar">يعني</td></tr><tr><td>Pages</td><td><b>pp.</b></td><td class="ar">صفحات</td></tr><tr><td>Master of Arts</td><td><b>MA</b></td><td class="ar">ماجستير</td></tr><tr><td>Doctor of Philosophy</td><td><b>PhD</b></td><td class="ar">دكتوراه</td></tr><tr><td>Undergraduate</td><td><b>UG</b></td><td class="ar">بكالوريوس (مرحلة)</td></tr></table></div>
+<p class="go ar">🎮 بيجي في: <a href="#q1d">Q1-D</a> (12 من هذي الـ 14)</p></div></div>
+
+<div class="cpanel" data-c="9"><div class="file"><h5>9 · Academic Vocabulary &amp; Verbs</h5>
+<b>I. Academic verbs → synonym (answer key) · الأفعال ومرادفها:</b><div class="ex">adapt = modify · arise = occur · conduct = carry out · characterise = have features of · clarify = explain · concentrate on = look at closely · be concerned with = deal with · demonstrate = show · determine = find · discriminate = distinguish · establish = found · exhibit = show · focus on = look at closely · generate = create · hold = be true · identify = pick out · imply = suggest · interact = work together · interpret = explain · manifest = show · overcome = defeat · propose = suggest · prove = turn out · recognise = accept · relate to = link · supplement = add to · undergo = experience · yield = produce</div>
+<b>Verbs of reference · أفعال النقل</b> (use the past tense · بالماضي):<ol>
+<li>Presenting a case: argue, claim, consider, hypothesise, suggest, believe, think, state<div class="ar">يعرض رأي.</div></li>
+<li>Reacting to a position: accept, admit, agree with, deny, doubt<div class="ar">يرد على رأي.</div></li>
+<li>Others: assume, conclude, discover, explain, imply, maintain, presume, reveal, show</li></ol>
+<div class="ex">A: ‘I may have made a mistake’ → A admitted that he might have made a mistake.<br>B: ‘I did not say…’ → B denied saying…<br>D: ‘I support C’s views’ → D agreed with C’s views.<br>E: ‘I’m not sure, but…probably’ → E assumed that…<br>F: ‘After much research, I’ve found…’ → F concluded that…<br>G: ‘I think it unlikely…’ → G doubted that…<br>H: ‘There may be a link…’ → H hypothesised a link…</div>
+<b>II. Academic adverbs · الظروف:</b><ol><li>Time: recently, currently, originally, previously, traditionally · Degree: considerably, substantially, particularly, highly, wholly · Manner: similarly, broadly, alternatively<div class="ar">ظروف زمن ودرجة وطريقة.</div></li>
+<li>Do not overuse adverbs alone; «fortunately» or «remarkably» may be unsuitable because they sound like the author's comment.<div class="ar">fortunately و remarkably ممكن ما تناسب.</div></li></ol>
+<div class="ex">✓ The results clearly demonstrate that the intervention was effective.<br>✓ The number of studies has increased significantly in recent years.<br>✓ The researchers originally intended to examine only undergraduate students.<br>✓ The findings are particularly important for understanding the issue.</div>
+<p class="go ar">🎮 بيجي في: <a href="#q1c">Q1-C</a> · <a href="#q3learn">Q3</a> · <a href="#ex-verbs">Extras</a></p></div></div>
+
+<div class="cpanel" data-c="10"><div class="file"><h5>10 · Words &amp; Phrases to avoid</h5><p class="ar" style="margin:0 0 6px">تجنّب الكلمات غير الرسمية والغامضة والمبالغ فيها والذاتية والغلط. ما ينطبق على الاقتباس الحرفي.</p><ol>
+<li><b>Too informal · غير رسمي</b><div class="ex">a bit → somewhat · a lot of / a couple of → many / several · isn't → is not · kind of / sort of → somewhat / to some degree · till → until / to · you → one</div></li>
+<li><b>Informal sentence starts · بدايات غير رسمية</b><div class="ex">Plus → Moreover / Furthermore · So → Therefore · And → (delete) · Besides → Additionally</div></li>
+<li><b>Too vague · غامض</b><div class="ex">stuff → belongings · thing → details / findings · a while → more than 30 years</div></li>
+<li><b>Too exaggerated · مبالغ</b><div class="ex">always / never → frequently / commonly / typically · perfect → an ideal solution · really / so / super → important / critical / crucial</div></li>
+<li><b>Too subjective · ذاتي</b><div class="ex">beautiful, ugly, wonderful, horrible, great, boring → relevant · obviously / naturally / of course → clearly</div></li>
+<li><b>Generally incorrect · غلط شائع</b><div class="ex">literally → (delete) · would of → would have</div></li></ol>
+<p class="go ar">🎮 بيجي في: <a href="#q1c">Q1-C</a> · <a href="#q2c">Q2-C</a> · <a href="#ex-avoid">Extras</a></p></div></div>
+
+<div class="cpanel" data-c="11"><div class="file"><h5>11 · Rewrite &amp; Proofreading</h5><ol>
+<li>In exams you have no time to rewrite, but proofreading is essential to avoid small errors.<div class="ar">في الاختبار ما تعيد الكتابة، بس لازم تراجع.</div></li>
+<li>Proofreading = checking for small errors. One error is easy to understand; many together are confusing. Spellcheck misses correctly spelt wrong words.<div class="ar">التدقيق = تدوّر الأخطاء الصغيرة.</div><div class="ex">A american senate once say: ‘Truth is frist casualty off war’.<br>Tow factors need to be considered. (→ Two)</div></li>
+<li><b>The 10 most common errors · أكثر 10 أخطاء:</b><div class="ex">Factual: …countries such as Africa · Word ending: young and innocence · Punctuation: …research team. (?) · Tense: Since 2005 there were → have been · Vocabulary: successfulness → success · Spelling: Pervious → Previous · Singular/plural: one of the largest company → companies · Style: conclude with a conclusion · Missing word: in (the) nineteenth century · Word order: are for needed success → are needed for success</div></li>
+<li>Rewriting practice from the file:<div class="ex">…It is hard to say how many interviews can be carried out in one day. I personally think that two is the maximum because it can get very tiring. A lot depends on the subject being researched.</div></li></ol>
+<p class="go ar">🎮 بيجي في: <a href="#q2c">Q2-C</a> · <a href="#q2d">Q2-D</a></p></div></div>
+
+<div class="cpanel" data-c="12"><div class="file"><h5>12 · What to Expect in the Final Exam?</h5><ol>
+<li><b>Q1 (13):</b> A explain characteristics (4) · B T/F + correct (4) · C best answer (2) · D abbreviations 12×0.25 (3)</li>
+<li><b>Q2 (12):</b> A ES/IS + fix (3) · B C/I titles + fix (3) · C rewrite paragraph: personal, unclear, emotive/grandiose (3) · D underline mistake + correct (1.5) · E inflated phrase from a box (1.5)</li>
+<li><b>Q3 (15):</b> summary 4 · synthesis 4 · position + one reason 2 · mechanics 5</li></ol>
+<p class="go ar">🎮 الموقع مرتب على هذا التوزيع: <a href="#s1">Q1</a> · <a href="#s2">Q2</a> · <a href="#s3">Q3</a></p></div></div>
+</div></section>
+
+<section id="todo"><div class="wrap">
+<div class="shead"><div><small>✅ STUDY TO-DO LIST</small><h2>قائمة المهام</h2><div class="ar">كل شابتر: وش تذاكر منه، ووش المتوقع يجي منه في الاختبار وكم درجته. مرتبة حسب الأهمية. علّم على اللي تخلصه.</div></div></div>
+<div class="tbar"><div class="bar"><span id="tbar"></span></div><b id="tcount">0 / 0</b></div>
+<div id="tlist"></div>
+<p class="ar" style="color:var(--mute);font-size:14px;margin-top:12px">الدرجات من ملف What to Expect in the Final Exam. نوع السؤال معروف، لكن الجمل نفسها في الاختبار ممكن تختلف.</p>
+</div></section>
+
+<!-- Q1 -->
+<section class="stage" id="s1"><div class="wrap">
+<div class="shead"><div><small>QUESTION 1 · 13 marks</small><h2>Features and components of academic writing</h2><div class="ar">خصائص الكتابة الأكاديمية ومكوناتها</div></div><span class="badge" id="b1">Not cleared</span></div>
+<h3 class="part" id="q1a"><i>Q1-A · 4 marks</i> Characteristics · الخصائص <span class="src">📂 What is Academic Writing?</span></h3>
+<div class="story"><p>📘 <b>Academic writing</b> = a formal style used in universities and scholarly publications (journal articles, books). It follows the normal writing process, but has special rules for <b>content, structure and style</b>.</p><p class="ar">الكتابة الأكاديمية = أسلوب رسمي يُستخدم في الجامعات والأبحاث. لها قواعد خاصة في المحتوى والتنظيم والأسلوب.</p></div>
+<div class="terms" id="t1"></div>
+<div id="w1a"></div>
+<h3 class="part" id="q1b"><i>Q1-B · 4 marks</i> True or false, then correct · صح أو خطأ وصحّح <span class="src">📂 عدة ملفات</span></h3>
+<div class="story"><p class="ar">في الاختبار لازم تكتب <b>T أو F</b>، ولو خطأ <b>تصحح الجملة</b>. التصحيح عليه نص الدرجة، فاقرأ التصحيح بعد كل جواب.</p></div>
+<div class="game" id="g1b"></div>
+<h3 class="part" id="q1c"><i>Q1-C · 2 marks</i> Choose the best answer · اختر الأفضل <span class="src">📂 Words &amp; Phrases to avoid + Academic Vocabulary</span></h3>
+<div class="game" id="g1c"></div>
+<h3 class="part" id="q1d"><i>Q1-D · 3 marks</i> Abbreviations · الاختصارات <span class="src">📂 Abbreviations (14 اختصار)</span></h3>
+<div class="terms" id="t1d"></div>
+<div class="game" id="g1d"></div>
+<div class="traps"><h4>⚠️ Exam traps · فخاخ</h4><ul class="ar">
+<li><b>e.g.</b> = for example (مثلاً) · <b>i.e.</b> = that is (يعني). أكثر اثنين ينخلطون.</li>
+<li><b>et al.</b> = and other authors (وآخرون) · <b>etc.</b> = et cetera (وغيرها).</li>
+<li><b>ibid.</b> = in the same place · <b>pp.</b> = pages · <b>Fig.</b> = figure. لاحظ النقطة في آخرها.</li>
+<li>الدرجات بدون نقط: <b>BA · BSc · MA · PhD · CV · HE · UG</b>.</li>
+<li>"you" ممنوعة في الكتابة الأكاديمية، استخدم <b>one</b> أو غيّر الجملة.</li></ul></div>
+</div></section>
+
+<!-- Q2 -->
+<section class="stage" id="s2"><div class="wrap">
+<div class="shead"><div><small>QUESTION 2 · 12 marks</small><h2>Editing for academic writing purposes</h2><div class="ar">التحرير للكتابة الأكاديمية</div></div><span class="badge" id="b2">Not cleared</span></div>
+<h3 class="part" id="q2a"><i>Q2-A · 3 marks</i> Effective (ES) or ineffective (IS) questions <span class="src">📂 Effective &amp; Ineffective Questions</span></h3>
+<div style="overflow-x:auto"><table class="log"><tr><th>❌ Ineffective specific question (IS)</th><th>✅ Effective specific question (ES)</th></tr>
+<tr><td>Simple answer: one word, a number, or a list<br><span class="ar">جوابه سهل: كلمة أو رقم أو قائمة</span></td><td>No simple answer: open-ended, cause/effect<br><span class="ar">مفتوح، يبحث عن سبب ونتيجة</span></td></tr>
+<tr><td>Cannot be answered (no information)<br><span class="ar">ما له جواب أو المعلومات مو متوفرة</span></td><td>Researchable with facts and data<br><span class="ar">ينبحث بحقائق وبيانات</span></td></tr>
+<tr><td>Only answered with an opinion<br><span class="ar">جوابه رأي بس</span></td><td>Opens the door to more research<br><span class="ar">يفتح مجال لأبحاث ثانية</span></td></tr>
+<tr><td>Often starts with who, when, where, how much, how many<br><span class="ar">يبدأ غالباً بـ مين، متى، وين، كم</span></td><td>Often starts with how, why, what<br><span class="ar">يبدأ غالباً بـ كيف، ليش، وش</span></td></tr>
+<tr><td>Fails the «so what?» test<br><span class="ar">ما أحد يهتم بجوابه</span></td><td>Passes the «so what?» test<br><span class="ar">مهم ويهم الناس</span></td></tr></table></div>
+<div class="game" id="g2a"></div>
+<div id="w2a"></div>
+<h3 class="part" id="q2b"><i>Q2-B · 3 marks</i> Title case capitalization · الحروف الكبيرة في العناوين <span class="src">📂 Title Case Capitalization</span></h3>
+<div class="terms" id="t2b"></div>
+<div class="game" id="g2b"></div>
+<h3 class="part" id="q2c"><i>Q2-C · 3 marks</i> Rewrite in academic style · أعد الكتابة بأسلوب أكاديمي <span class="src">📂 Rewrite &amp; Proofreading + What is Academic Writing?</span></h3>
+<div class="story"><p class="ar">الدكتورة قالت: ركّز على 3 مشاكل: <b>personal</b> (I, you, my opinion) و<b>unclear</b> (thing, stuff, a lot, for a while) و<b>emotive/grandiose</b> (horrible, amazing, the greatest, obviously). ودائماً شيل <b>الاختصارات</b> مثل isn't.</p></div>
+<div class="game" id="g2c"></div>
+<div id="w2c"></div>
+<h3 class="part" id="q2d"><i>Q2-D · 1.5 marks</i> Underline the mistake, then correct it · حدد الخطأ وصححه <span class="src">📂 Rewrite &amp; Proofreading</span></h3>
+<div class="story"><p>The 10 most common error types: <b>factual · word ending · punctuation · tense · vocabulary · spelling · singular/plural · style · missing word · word order</b>.</p><p class="ar">أكثر 10 أنواع أخطاء عند الطلاب. في كل سؤال: اختر الكلمة الغلط، وبيطلع لك التصحيح ونوع الخطأ.</p></div>
+<div class="game" id="g2d"></div>
+<div id="w2d"></div>
+<h3 class="part" id="q2e"><i>Q2-E · 1.5 marks</i> Inflated or redundant phrases · العبارات المطوّلة <span class="src">📂 What is Academic Writing? (Long-winded)</span></h3>
+<div class="story"><p class="ar">في الاختبار بيعطونك <b>صندوق كلمات</b>، وتختار المرادف المختصر وتعيد كتابة الجملة. القاعدة: لو تقدر تقولها بكلمة وحدة، قلها بكلمة وحدة. التمارين هنا للتدريب على الفكرة، والكلمات في الاختبار ممكن تختلف.</p></div>
+<div class="game" id="g2e"></div>
+</div></section>
+
+<!-- Q3 -->
+<section class="stage" id="s3"><div class="wrap">
+<div class="shead"><div><small>QUESTION 3 · 15 marks</small><h2>Summary · synthesis · position essay</h2><div class="ar">لخّص النصين، وقارن بينهم، وبعدين اكتب رأيك مع سبب</div></div><span class="badge" id="b3">Not cleared</span></div>
+<h3 class="part" id="q3learn"><i>LEARN</i> The rubric and the three paragraphs · الرّبرك <span class="src">📂 What to Expect in the Final Exam? + Summarizing and Paraphrasing + Summary Rules</span></h3>
+<div style="overflow-x:auto"><table class="log"><tr><th>Part</th><th>What the marker wants</th><th>Marks</th></tr>
+<tr><td><b>Summary paragraph</b></td><td>The main idea(s) of <b>both</b> texts, <b>objectively</b>.<br><span class="ar">الفكرة الرئيسية للنصين بدون رأيك.</span></td><td>4</td></tr>
+<tr><td><b>Synthesis paragraph</b></td><td>An objective <b>comparison and/or contrast</b> of the main ideas.<br><span class="ar">وش يتفقون فيه ووش يختلفون، بدون رأيك.</span></td><td>4</td></tr>
+<tr><td><b>Position</b></td><td>Your thesis/position <b>clearly stated</b> + <b>one reason</b>.<br><span class="ar">رأيك بوضوح + سبب واحد.</span></td><td>2</td></tr>
+<tr><td><b>Mechanics</b></td><td>Punctuation, spelling, grammar, vocabulary.<br><span class="ar">الترقيم والإملاء والقواعد والمفردات.</span></td><td>5</td></tr>
+<tr><td colspan="2"><b>Total</b></td><td><b>15</b></td></tr></table></div>
+<div class="terms" id="t3"></div>
+<h3 class="part" id="q3order"><i>PLAY</i> Order the essay · رتّب المقال</h3>
+<div class="game" id="g3o"></div><div class="game" id="g3q"></div>
+<h3 class="part" id="q3practice"><i>WRITE</i> Practice essay · مقال تدريبي</h3>
+<div class="story"><p class="ar">النصين تحت كتبتهم لك للتدريب (مو من الاختبار). اكتب المقال كامل في المربع كأنك في الاختبار، بعدين افتح الجواب النموذجي وقارن بالرّبرك.</p></div>
+<div class="txt"><b>Text A.</b> Online learning gives students more flexibility than traditional classes. Learners can study at their own pace, review recorded lectures, and balance their education with work or family duties. Several surveys have found that working adults are more likely to complete a degree when courses are offered online.</div>
+<div class="txt"><b>Text B.</b> Face-to-face classes remain important for student success. Researchers have reported that students in physical classrooms ask more questions and receive faster feedback from teachers. They also build stronger relationships with classmates, which can increase motivation and reduce the number of students who drop out.</div>
+<div id="w3"></div>
+<div class="traps"><h4>⚠️ Essay traps · فخاخ المقال</h4><ul class="ar">
+<li><b>لا تحط رأيك</b> في الملخص ولا في المقارنة. الرأي مكانه <b>Position</b> بس.</li>
+<li>الملخص = <b>الفكرة الرئيسية + النقاط المهمة</b>، بكلامك أنت، بدون تفاصيل ولا أمثلة صغيرة.</li>
+<li>في المقارنة استخدم كلمات ربط: <b>Both · Similarly · However · In contrast · Whereas · While</b>.</li>
+<li>في الرأي: <b>جملة رأي واضحة + سبب واحد</b>. هنا بس مسموح I believe.</li>
+<li>Mechanics عليها <b>5 درجات</b>: راجع الترقيم والإملاء، ولا تستخدم isn't أو a lot أو you.</li></ul></div>
+</div></section>
+
+<!-- EXTRAS -->
+<section class="stage" id="s4"><div class="wrap">
+<div class="shead"><div><small>EXTRAS · used inside every question</small><h2>Transitions, verbs and words to avoid</h2><div class="ar">أدوات تحتاجها في كل الأسئلة</div></div><span class="badge" id="b4">Not cleared</span></div>
+<h3 class="part" id="ex-tr"><i>LEARN</i> Transition words · كلمات الربط <span class="src">📂 Transition Words + Words &amp; Phrases to avoid</span></h3>
+<div class="terms" id="t4a"></div>
+<div class="game" id="g4a"></div>
+<h3 class="part" id="ex-verbs"><i>LEARN</i> Academic &amp; reporting verbs · الأفعال الأكاديمية <span class="src">📂 Academic Vocabulary &amp; Verbs</span></h3>
+<div class="terms" id="t4b"></div>
+<div class="game" id="g4b"></div>
+<h3 class="part" id="ex-avoid"><i>PLAY</i> Words &amp; phrases to avoid · كلمات تتجنبها <span class="src">📂 Words &amp; Phrases to avoid</span></h3>
+<div class="terms" id="t4c"></div>
+<div class="game" id="g4c"></div>
+</div></section>
+
+<style>#finish{padding:50px 0 70px;text-align:center}#finish h2{font-size:clamp(30px,4vw,44px)}.cert{max-width:640px;margin:20px auto 0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.cert .big{font-family:"Newsreader";font-size:56px;color:var(--red);line-height:1}.chk{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:16px 0}.chk span{border:1px solid var(--line);border-radius:20px;padding:6px 12px;font-size:14px;color:var(--mute)}.chk span.on{border-color:var(--grn);color:var(--grn)}footer{color:var(--mute);font-size:13px;text-align:center;padding:0 20px 30px}</style>
+<section id="finish"><div class="wrap"><h2>Your progress</h2><p class="ar" style="text-align:center;color:var(--mute)">خلّص الأقسام الأربعة عشان تكون جاهز للفاينل</p>
+<div class="cert"><div class="big" id="xp2">0</div><div class="disp" style="color:var(--mute);margin-top:4px">TOTAL XP</div><div class="chk" id="chk"></div><p id="rank" class="disp" style="font-size:22px;margin:8px 0 14px"></p><button id="reset">Reset progress · ابدأ من جديد</button></div></div></section>
+<footer>GENG 1323 Academic Writing · Study game based on the course materials · Practice texts and sentences marked as practice are written for training</footer>
+
+<script>
+{
+
+const $=id=>document.getElementById(id);
+let st={xp:0,done:{}};
+try{const s=JSON.parse(localStorage.getItem("awgame")||"null");if(s&&typeof s.xp==="number")st=s}catch(e){}
+const save=()=>{try{localStorage.setItem("awgame",JSON.stringify(st))}catch(e){}};
+const SEC=[["Q1 Features"],["Q2 Editing"],["Q3 Essay"],["Extras"]];
+function paint(){$("xp").textContent=st.xp;$("xp2").textContent=st.xp;
+SEC.forEach((_,q)=>{const n=q+1,b=$("b"+n);if(!b)return;b.textContent=st.done[n]?"✓ Cleared":"Not cleared";b.classList.toggle("on",!!st.done[n])});
+$("chk").innerHTML=SEC.map((s,q)=>`<span class="${st.done[q+1]?"on":""}">${st.done[q+1]?"✓":"○"} ${s[0]}</span>`).join("");
+const c=SEC.filter((_,q)=>st.done[q+1]).length;$("rank").textContent=c===4?"🎓 Ready for the final · جاهز":c>=2?"✍️ Getting there · كمّل":"📖 Start practising · ابدأ"}
+const addXP=n=>{st.xp+=n;save();paint()};
+const partDone={};const part=(s,k,need)=>{partDone[s]=partDone[s]||new Set();partDone[s].add(k);if(partDone[s].size>=need){st.done[s]=1;save();paint()}};
+$("reset").onclick=()=>{st={xp:0,done:{}};save();paint()};
+document.querySelectorAll('nav a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();const t=document.getElementById(a.getAttribute("href").slice(1));if(t)t.scrollIntoView({behavior:"smooth",block:"start"});const d=a.closest("details");if(d)d.open=false}));
+document.querySelectorAll(".dd").forEach(d=>d.addEventListener("toggle",()=>{if(d.open)document.querySelectorAll(".dd").forEach(o=>{if(o!==d)o.open=false})}));
+document.addEventListener("click",e=>{if(!e.target.closest(".dd"))document.querySelectorAll(".dd").forEach(o=>o.open=false)});
+function typein(id,rounds,onDone){const el=$(id);let i=0,score=0;const norm=s=>s.replace(/[\s]+/g," ").trim();
+function card(){const r=rounds[i];el.innerHTML=`<div class="ghud"><span>${i+1} / ${rounds.length}</span><span>+${score} XP</span></div><div class="gbar"><span style="width:${i/rounds.length*100}%"></span></div><div class="qbox"><div>${r.q}</div>${r.ar?`<div class="ar">${r.ar}</div>`:""}</div><div class="crow"><input class="ans" aria-label="Your answer" placeholder="Type here"><button class="ck">Check · تحقق</button><button class="hn">Show · الجواب</button></div><p class="fb ar"></p>`;
+const inp=el.querySelector("input"),fb=el.querySelector(".fb");inp.oninput=()=>{fb.textContent=""};
+const next=()=>{const n=document.createElement("button");n.textContent=i<rounds.length-1?"Next · التالي":"Finish · خلصت";n.style.marginTop="10px";n.onclick=()=>{i++;i<rounds.length?card():end()};el.appendChild(n)};
+el.querySelector(".hn").onclick=()=>{fb.className="fb ar";fb.textContent="الجواب: "+r.a[0]+(r.h?" · "+r.h:"");el.querySelector(".ck").remove();el.querySelector(".hn").remove();inp.disabled=true;next()};
+const ck=()=>{const v=norm(inp.value);if(!v){fb.className="fb ar r";fb.textContent="اكتب جوابك أول";return}
+if(r.a.some(x=>norm(x)===v)){score+=10;addXP(10);inp.disabled=true;fb.className="fb ar g";fb.textContent="✓ +10 XP"+(r.h?" · "+r.h:"");el.querySelector(".ck").remove();el.querySelector(".hn").remove();next()}
+else{fb.className="fb ar r";fb.textContent="✗ مو هذا. انتبه للحروف الكبيرة والصغيرة والنقط (مثل BSc و e.g.). جرّب مرة ثانية أو اضغط Show."}};
+el.querySelector(".ck").onclick=ck;inp.onkeydown=e=>{if(e.key==="Enter")ck()}}
+function end(){el.innerHTML=`<div class="won"><div class="disp">✓ Done! +${score} XP</div></div>`;const b=document.createElement("button");b.textContent="Again · مرة ثانية";b.onclick=()=>{i=0;score=0;card()};el.querySelector(".won").appendChild(b);onDone&&onDone()}
+card()}
+
+/* ===== Q1-A ===== */
+terms("t1",[
+["1. Formal and unbiased","Neutral; based on evidence, not the writer's own ideas. Every claim needs evidence. No slang, contractions or clichés.","رسمي ومحايد: مبني على أدلة مو على رأي الكاتب، وكل ادعاء له دليل. بدون عامية ولا اختصارات مثل isn't.","«a lot of… a little» → «many… somewhat»"],
+["2. Clear and precise","Specific words, not vague ones. Do not hedge too much («perhaps»).","واضح ودقيق: كلمات محددة بدل الكلمات العامة، وبدون تردد زايد.","«people… this thing… a long time» → «researchers… this phenomenon… at least 10 years»"],
+["3. Focused and well structured","Has a clear purpose and research question. Only relevant information. Clear paragraphs, evidence and transitions.","مركّز ومنظم: له هدف وسؤال بحث، وكل معلومة لها علاقة، وفقرات واضحة مع أدلة وكلمات ربط.",""],
+["4. Well sourced","Uses credible sources as evidence and always cites them (e.g., APA). Check sources with the CRAAP test.","مدعوم بمصادر موثوقة، ودايماً توثّقها. ومعيار CRAAP: Currency, Relevance, Authority, Accuracy, Purpose.","Wikipedia is usually not cited."],
+["5. Correct and consistent","Same rules every time: numbers, abbreviations, verb tenses, capitalization, US spelling.","صحيح ومتّسق: نفس القواعد طول النص في الأرقام والاختصارات والأزمنة والحروف الكبيرة والإملاء الأمريكي.","Simple past to report studies."],
+["✗ Not personal","Avoid «you». Avoid «I think / in my opinion» (except in your position).","مو شخصي: بدون you، وبدون رأيي (إلا في فقرة الرأي).","«you must» → «one must» / «teachers must»"],
+["✗ Not long-winded","Be concise. Clear pronouns. No redundancy. One word instead of phrasal verbs.","مو مطوّل: مختصر ومباشر، وبدون تكرار، وكلمة وحدة بدل الفعل المركب.","«carried on in the year 2018» → «continued in 2018»"],
+["✗ Not emotive or grandiose","No emotional or exaggerated claims. Use facts.","مو عاطفي ولا مبالغ: بدون horrible وthe greatest، استخدم حقائق.","«horrible tragedy» → «the injury and mortality rates were among the highest»"]]);
+written("w1a",[
+{tag:"Q1-A practice · 1 mark each",q:"Briefly explain: «Formal and unbiased».",ar:"اشرح باختصار: رسمي ومحايد.",model:["Academic writing presents information <b>impartially</b>. Arguments are based on <b>evidence</b>, not on the writer's opinions, and it avoids <b>informal language</b> such as slang and contractions."],arx:"محايد + مبني على أدلة + بدون عامية.",keys:["impartial","evidence","no informal language"]},
+{tag:"Q1-A practice",q:"Briefly explain: «Clear and precise».",ar:"",model:["The writer uses <b>specific</b> words so the reader knows exactly what is meant, and <b>avoids vague</b> words like «thing» or «a long time»."],arx:"كلمات محددة بدل العامة.",keys:["specific","avoid vague words"]},
+{tag:"Q1-A practice",q:"Briefly explain: «Focused and well structured».",ar:"",model:["The text has a <b>clear purpose</b> and research question, includes only <b>relevant</b> information, and is organised in <b>paragraphs</b> with evidence and transitions."],arx:"هدف واضح + معلومات لها علاقة + فقرات.",keys:["clear purpose","relevant only","paragraphs"]},
+{tag:"Q1-A practice",q:"Briefly explain: «Well sourced».",ar:"",model:["Claims are supported by <b>credible sources</b>, which are always <b>cited</b> using one citation style (e.g., APA)."],arx:"مصادر موثوقة + توثيق.",keys:["credible sources","cite"]},
+{tag:"Q1-A practice",q:"Briefly explain: «Correct and consistent».",ar:"",model:["The writer applies the <b>same style rules</b> throughout: numbers, abbreviations, verb tenses, capitalization and spelling."],arx:"نفس القواعد طول النص.",keys:["same rules","numbers, tenses, capitals"]},
+{tag:"Q1-A practice",q:"Briefly explain why academic writing is «not personal».",ar:"",model:["It focuses on the <b>research</b>, not the writer. It avoids <b>«you»</b> (use «one» instead) and phrases like <b>«I think»</b>, except when stating a position."],arx:"بدون you وبدون رأيي.",keys:["focus on research","no «you»","no «I think»"]}]);
+/* ===== Q1-B ===== */
+const TF=["T · True","F · False"];
+quiz("g1b",[
+{q:"Academic writing is a formal style used in universities and scholarly publications.",o:TF,a:0,w:"صحيح."},
+{q:"Contractions such as «isn't» are acceptable in academic writing.",o:TF,a:1,w:"خطأ. التصحيح: Contractions should be avoided; write «is not»."},
+{q:"Writers should address the reader directly with «you».",o:TF,a:1,w:"خطأ. التصحيح: Avoid «you»; use «one» or rephrase."},
+{q:"All claims should be supported with relevant evidence.",o:TF,a:0,w:"صحيح."},
+{q:"Using hedging words like «perhaps» makes your argument sound more confident.",o:TF,a:1,w:"خطأ. التصحيح: Hedging can make you sound less confident; write «This suggests that…»."},
+{q:"Wikipedia is usually considered a reliable source to cite in academic writing.",o:TF,a:1,w:"خطأ. التصحيح: Wikipedia is useful for background but usually not cited; use academic databases."},
+{q:"The CRAAP test checks Currency, Relevance, Authority, Accuracy and Purpose.",o:TF,a:0,w:"صحيح."},
+{q:"Long and complicated sentences make writing more academic.",o:TF,a:1,w:"خطأ. التصحيح: Academic writing should be concise and direct."},
+{q:"Emotive language helps the reader understand the research objectively.",o:TF,a:1,w:"خطأ. التصحيح: Avoid emotive language; use objective facts."},
+{q:"In this course, the simple past is usually used to report on studies.",o:TF,a:0,w:"صحيح (مكتوب في ملف What is Academic Writing)."},
+{q:"A summary should include your personal opinion about the text.",o:TF,a:1,w:"خطأ. التصحيح: A summary has no opinions, background knowledge or personal information."},
+{q:"Transition words should start every sentence to make the text clear.",o:TF,a:1,w:"خطأ. التصحيح: Do not overuse them; too many make the text repetitive."},
+{q:"An effective research question often begins with how, why or what.",o:TF,a:0,w:"صحيح."},
+{q:"In title case, all words of four letters or more are capitalized.",o:TF,a:0,w:"صحيح، مثل With وBetween وFrom."},
+{q:"Academic writing builds on previous research.",o:TF,a:0,w:"صحيح، هي collaborative."},
+{q:"Repetition is never allowed in academic writing.",o:TF,a:1,w:"خطأ. التصحيح: Some repetition is normal (e.g., in a conclusion); avoid unnecessary repetition."}],()=>part(1,"b",4));
+/* ===== Q1-C ===== */
+quiz("g1c",[
+{q:"Which sentence is most appropriate for academic writing?",o:["A lot of studies have looked at this issue.","Several studies have examined this issue.","Loads of studies have examined this issue.","A couple of studies looked at this."],a:1,w:"Several + examined = رسمي"},
+{q:"Which sentence avoids the second-person point of view?",o:["You can clearly see the results.","As you can see, the results support the hypothesis.","The results clearly support the hypothesis.","You can see that it works."],a:2,w:"بدون you"},
+{q:"Which sentence is most objective?",o:["The study provides a fantastic explanation.","The study provides a comprehensive explanation.","The study provides a great explanation.","The study is wonderful."],a:1,w:"comprehensive = موضوعي"},
+{q:"Which sentence is most appropriate for a scholarly paper?",o:["The results are really clearly showing that it worked.","The results clearly demonstrate that the intervention was effective.","The results very obviously show it worked.","The results definitely prove it."],a:1,w:"من ملف Academic Vocabulary"},
+{q:"Choose the best transition: «The results were inconsistent. ____, further investigation was necessary.»",o:["So","And","Therefore","Plus"],a:2,w:"So وAnd وPlus في بداية الجملة غير رسمية"},
+{q:"Which sentence uses the most appropriate expression?",o:["The study ran from 2010 till 2015.","The study was conducted from 2010 to 2015.","The study was done from 2010 up till 2015.","The study went on from 2010 till 2015."],a:1,w:"till غير رسمية: استخدم to أو until"},
+{q:"Which word means a source is up to date in the CRAAP test?",o:["Currency","Authority","Purpose","Accuracy"],a:0,w:"Currency = حداثة المصدر"},
+{q:"Which sentence avoids an unjustified assumption?",o:["Obviously, the participants were influenced by social media.","Naturally, they were influenced.","The findings suggest that participants may have been influenced by social media.","Of course they were influenced."],a:2,w:"obviously وnaturally وof course = ذاتية"}],()=>part(1,"c",4));
+/* ===== Q1-D ===== */
+terms("t1d",[["Degrees & documents","BA · BSc · MA · PhD · CV · HE · UG","بكالوريوس آداب · بكالوريوس علوم · ماجستير · دكتوراه · سيرة ذاتية · تعليم عالي · مرحلة البكالوريوس",""],["In-text Latin","e.g. · i.e. · et al. · etc. · ibid.","مثلاً · يعني · وآخرون · وغيرها · في نفس المصدر",""],["References","Fig. · pp.","شكل · صفحات",""]]);
+typein("g1d",[
+{q:"Bachelor of Arts",a:["BA"]},{q:"Bachelor of Science",a:["BSc"]},{q:"Curriculum Vitae",a:["CV"]},{q:"Higher Education",a:["HE"]},
+{q:"for example",a:["e.g."],h:"لا تنسى النقطتين"},{q:"and other (authors)",a:["et al."]},{q:"et cetera",a:["etc."]},{q:"Figure",a:["Fig."]},
+{q:"in the same place",a:["ibid."]},{q:"that is",a:["i.e."],h:"i.e. = يعني، و e.g. = مثلاً"},{q:"pages",a:["pp."]},{q:"Master of Arts",a:["MA"]},
+{q:"Doctor of Philosophy",a:["PhD"]},{q:"Undergraduate",a:["UG"]}],()=>part(1,"d",4));
+
+/* ===== Q2-A ===== */
+const ESIS=["ES · Effective","IS · Ineffective"];
+quiz("g2a",[
+{q:"How many students study at Effat University?",o:ESIS,a:1,w:"IS: جوابه رقم. Effective: How does class size at Effat University affect student participation?"},
+{q:"What effect does daily use of Twitter have on the attention span of under-16s?",o:ESIS,a:0,w:"ES: محدد وقابل للبحث"},
+{q:"What effect does social media have on people's minds?",o:ESIS,a:1,w:"IS: عام جداً (أي سوشال؟ أي ناس؟ أي تأثير؟)"},
+{q:"Does the US or the UK have a better healthcare system?",o:ESIS,a:1,w:"IS: «better» رأي. Effective: How do the US and the UK compare in health outcomes among low-income people with chronic illnesses?"},
+{q:"How effective is pet therapy among the elderly?",o:ESIS,a:0,w:"ES: محدد وقابل للبحث"},
+{q:"When was the first smartphone invented?",o:ESIS,a:1,w:"IS: جوابه تاريخ. Effective: How has smartphone use changed the way university students study?"},
+{q:"Why is there a housing crisis in the Netherlands?",o:ESIS,a:1,w:"IS: «why» هنا مفتوح زيادة. Effective: What impact have university internationalization policies had on housing affordability in the Netherlands?"},
+{q:"How can careless driving be prevented?",o:ESIS,a:1,w:"IS: يطلب حل جاهز وغير مركّز. Effective: What effect do different legal approaches have on careless driving in Holland and Spain?"},
+{q:"What solutions have been put forth to help solve the obesity crisis in the Middle East?",o:ESIS,a:0,w:"ES: محدد ومكان واضح"}],()=>part(2,"a",5));
+written("w2a",[
+{tag:"Change the ineffective question into an effective one",q:"«Is fast food bad?»",ar:"حوّلها لسؤال فعّال.",model:["How does eating fast food more than three times a week affect the health of university students in Saudi Arabia?"],arx:"حدد: مين؟ وين؟ وش التأثير؟ وخلّه يبدأ بـ How/What.",keys:["specific group","place","how / what","researchable"]},
+{tag:"From topic to specific question",q:"Topic: «Video games»",ar:"حوّل الموضوع لسؤال محدد.",model:["Are children who play violent video games more likely to behave aggressively at school?"],arx:"",keys:["specific","researchable"]},
+{tag:"From topic to specific question",q:"Topic: «Homelessness»",ar:"",model:["What can be done to help homeless people in the area find permanent housing?"],arx:"",keys:["specific","researchable"]}]);
+/* ===== Q2-B ===== */
+terms("t2b",[
+["Capitalize ✅","First word of the title and subtitle · first word after a colon · major words (nouns, verbs incl. is/are, adjectives, adverbs, pronouns) · all words of 4+ letters · both parts of hyphenated words (Self-Report)","كبّر: أول كلمة، وأول كلمة بعد النقطتين، والكلمات الأساسية (حتى Is وAre)، وأي كلمة 4 حروف أو أكثر، والجزئين في الكلمة اللي فيها شرطة.","«With», «Between», «From», «Among» → capital"],
+["Lowercase ❌","Minor words of 3 letters or fewer: articles (a, an, the), short conjunctions (and, but, or, for, nor, so, yet, as, if), short prepositions (at, by, in, of, on, to, up, via, per, off)","صغّر: الكلمات الصغيرة 3 حروف أو أقل، إلا لو كانت أول كلمة أو بعد النقطتين.","«The Role of Parents in Education»"]]);
+const CI=["C · Correct","I · Incorrect"];
+quiz("g2b",[
+{q:"The Effect of Social Media on Teenagers",o:CI,a:0,w:"صحيح."},
+{q:"A Study Of Climate Change In Saudi Arabia",o:CI,a:1,w:"I → A Study of Climate Change in Saudi Arabia (of وin صغيرة)"},
+{q:"the impact of Online Learning on students",o:CI,a:1,w:"I → The Impact of Online Learning on Students"},
+{q:"Learning With Technology: A New Approach",o:CI,a:0,w:"صحيح: With 4 حروف، وA بعد النقطتين."},
+{q:"Stress and Sleep among University Students",o:CI,a:1,w:"I → Stress and Sleep Among University Students (Among 5 حروف)"},
+{q:"Self-report Measures in Psychology",o:CI,a:1,w:"I → Self-Report Measures in Psychology"},
+{q:"Why Students Fail: an Analysis",o:CI,a:1,w:"I → Why Students Fail: An Analysis (بعد النقطتين كبير)"},
+{q:"Is Fast Food Bad for Children?",o:CI,a:0,w:"صحيح: Is فعل يتكبّر، وfor صغيرة."},
+{q:"Between Two Cultures: Identity in Arab Families",o:CI,a:0,w:"صحيح."},
+{q:"The Role Of Parents In Education",o:CI,a:1,w:"I → The Role of Parents in Education"}],()=>part(2,"b",5));
+/* ===== Q2-C ===== */
+const PR=["Personal","Unclear / vague","Emotive / grandiose","Too informal"];
+quiz("g2c",[
+{q:"«In my opinion, you should always check your sources.»",o:PR,a:0,w:"Personal → Sources should always be checked."},
+{q:"«People have been interested in this thing for a long time.»",o:PR,a:1,w:"Unclear → Researchers have been interested in this phenomenon for at least 10 years."},
+{q:"«This horrible tragedy was obviously the worst disaster ever.»",o:PR,a:2,w:"Emotive → The accident had one of the highest mortality rates in recent history."},
+{q:"«The sample isn't big and the results are kind of weak.»",o:PR,a:3,w:"Informal → The sample is not large, and the results are somewhat weak."},
+{q:"«Charles Dickens is the greatest writer ever and changed all literature.»",o:PR,a:2,w:"Grandiose → Dickens is one of the best-known Victorian writers and significantly influenced the English novel."},
+{q:"«I think the stuff in the report is really important.»",o:PR,a:0,w:"Personal + vague → The findings in the report are important. (I think + stuff + really)"}],()=>part(2,"c",5));
+written("w2c",[
+{tag:"Q2-C exam style · rewrite the paragraph",q:"«I think social media is a really horrible thing for teenagers. You can see that they spend a lot of time on it, and it obviously destroys their lives. Plus, their grades are kind of bad.»",ar:"أعد كتابتها بأسلوب أكاديمي.",model:["Social media <b>may have negative effects</b> on teenagers. <b>Research suggests</b> that many teenagers spend <b>several hours a day</b> on social media, which <b>can affect</b> their well-being. <b>Furthermore</b>, heavy use has been linked to <b>lower</b> academic performance."],arx:"شلت: I think (شخصي)، horrible/destroys/obviously (عاطفي)، thing/a lot (غامض)، You (شخصي)، Plus/kind of (عامي).",keys:["no I / you","no emotive words","specific words","formal transition"]},
+{tag:"Q2-C · rewrite (from the course)",q:"«It is hard to say how many interviews can be carried out in one day. I personally think that two is the maximum because it can get very tiring. A lot depends on the subject being researched.»",ar:"",model:["The number of interviews that can be conducted in one day <b>varies</b>. Two interviews per day <b>may be a practical maximum</b>, since interviewing is demanding. <b>The number also depends on</b> the research subject."],arx:"شلت I personally think (شخصي)، A lot (غامض)، carried out → conducted.",keys:["no «I personally think»","conducted","more precise"]}]);
+/* ===== Q2-D ===== */
+quiz("g2d",[
+{q:"Corruption is a problem in many countries such as <u>Africa</u>.",ar:"وش نوع الخطأ؟",o:["Factual","Spelling","Tense","Word order"],a:0,w:"Factual: Africa قارة مو دولة → such as Nigeria"},
+{q:"She was young and innocence.",o:["innocence → innocent","young → youth","was → were","and → but"],a:0,w:"Word ending"},
+{q:"What is the optimum size for a research team.",o:[". → ?","is → are","size → sized","team → teams"],a:0,w:"Punctuation: سؤال يحتاج علامة استفهام"},
+{q:"Since 2005 there were three major earthquakes in the region.",o:["were → have been","Since → For","three → third","region → regions"],a:0,w:"Tense: Since + present perfect"},
+{q:"Flexibility is vital to the successfulness of a company.",o:["successfulness → success","vital → vitally","Flexibility → Flexible","company → companies"],a:0,w:"Vocabulary"},
+{q:"Pervious experience can sometimes be a disadvantage.",o:["Pervious → Previous","can → could","be → being","disadvantage → disadvantages"],a:0,w:"Spelling"},
+{q:"It is one of the largest company in Asia.",o:["company → companies","largest → larger","in → at","It is → There is"],a:0,w:"Singular/plural: one of the + جمع"},
+{q:"Finally, the essay will conclude with a conclusion.",o:["Style: «conclude with a conclusion» is redundant","Spelling","Tense","Word order"],a:0,w:"Style → Finally, the essay will draw some conclusions."},
+{q:"This is an idea established by David Ricardo in nineteenth century.",o:["Missing «the»: in the nineteenth century","Spelling","Tense","Factual"],a:0,w:"Missing word"},
+{q:"Three skills are for needed success in the academic world.",o:["Word order: needed for success","Spelling","Tense","Missing word"],a:0,w:"Word order"},
+{q:"Both companies focus on mass marketing to promote its line of products.",o:["its → their","focus → focuses","mass → massive","line → lines"],a:0,w:"Singular/plural: Both companies → their"},
+{q:"The Arts Faculty has it's own library.",o:["it's → its","has → have","own → owned","library → libraries"],a:0,w:"Punctuation: it's = it is"},
+{q:"She selected Budapest in Hungry for the research centre.",o:["Hungry → Hungary","selected → select","centre → center","for → to"],a:0,w:"Spelling"},
+{q:"From 2008 to 2012 there are few cases of cholera.",o:["are → were","few → a few","cases → case","From → Since"],a:0,w:"Tense: فترة في الماضي"},
+{q:"Products such as Tiger biscuits are well known to kids.",o:["kids → children","known → knew","such as → like","are → is"],a:0,w:"Style: kids غير رسمية"}],()=>part(2,"d",5));
+written("w2d",[{tag:"Proofread the paragraph (from the course)",q:"«Bicycle is one of most efficient machine ever designed. Cyclists can travel for times faster than walkers when using less enorgy to do so. Variouspeople invented early versions of the bicycle, but the first modle with pedals which was successful mass-produced was make by a frenchman, Ernest Michaux, on 1861. Later aditions included pneumatic tyres and gears. Today hundreds of million of bicycles are in use over all world.»",ar:"صحح كل الأخطاء.",model:["<b>The</b> bicycle is one of <b>the</b> most efficient <b>machines</b> ever designed. Cyclists can travel <b>four</b> times faster than walkers <b>while</b> using less <b>energy</b> to do so. <b>Various people</b> invented early versions of the bicycle, but the first <b>model</b> with pedals which was <b>successfully</b> mass-produced was <b>made</b> by a <b>Frenchman</b>, Ernest Michaux, <b>in</b> 1861. Later <b>additions</b> included pneumatic tyres and gears. Today hundreds of <b>millions</b> of bicycles are in use <b>all over the</b> world."],arx:"الأخطاء: كلمات ناقصة (The, the)، مفرد/جمع (machines, millions)، إملاء (four, energy, model, additions)، نهاية الكلمة (successfully)، زمن (made)، حرف كبير (Frenchman)، حرف جر (in).",keys:["missing words","singular/plural","spelling","in 1861","Frenchman"]}]);
+/* ===== Q2-E ===== */
+quiz("g2e",[
+{q:"«Due to the fact that the sample was small, the results are limited.»",o:["Because","Although","However","Unless"],a:0,w:"due to the fact that → because"},
+{q:"«The survey was used in order to collect data.»",o:["to","for that","so","then"],a:0,w:"in order to → to"},
+{q:"«At this point in time, no cure exists.»",o:["Now / Currently","Then","Soon","Never"],a:0,w:"at this point in time → now"},
+{q:"«Interest in this topic carried on in the year 2018.»",o:["continued in 2018","went on in year 2018","carried in 2018","kept on in 2018"],a:0,w:"من ملف What is AW: carried on → continued، in the year 2018 → in 2018"},
+{q:"«A large number of students failed the test.»",o:["Many","Few","Each","Some of"],a:0,w:"a large number of → many"},
+{q:"«The device has the ability to store data.»",o:["can","must","may not","should"],a:0,w:"has the ability to → can"},
+{q:"«The committee made a decision to delay the project.»",o:["decided","made","delayed","thought"],a:0,w:"made a decision → decided"},
+{q:"«In spite of the fact that it rained, the event continued.»",o:["Although","Because","Since","So"],a:0,w:"in spite of the fact that → although"},
+{q:"«The end result was positive.»",o:["The result","The final end","The ending result","The end"],a:0,w:"end result = تكرار → result"},
+{q:"«They will conduct an investigation of the problem.»",o:["investigate","look","see","search"],a:0,w:"conduct an investigation of → investigate"}],()=>part(2,"e",5));
+
+/* ===== Q3 ===== */
+terms("t3",[
+["1. Summary paragraph","Main idea + key points of BOTH texts, in your own words, objectively. No opinions, no background knowledge, no personal information, no small details.","لخّص الفكرة الرئيسية والنقاط المهمة للنصين بكلامك، بدون رأيك ولا تفاصيل صغيرة.","Text A argues that… Text B claims that…"],
+["2. Synthesis paragraph","Compare and/or contrast the main ideas of the two texts, objectively. Show how they agree and differ.","قارن: وين يتفقون ووين يختلفون، بدون رأيك.","Both texts… · However, while A…, B… · Similarly… · In contrast…"],
+["3. Position paragraph","State your thesis clearly and support it with ONE reason.","قل رأيك بوضوح مع سبب واحد. هنا بس تقدر تقول I believe.","I believe that… because…"],
+["How to summarize","Read → ask «What was this text about?» → write one or two complete sentences in your own words.","اقرأ، واسأل نفسك وش النص يقول، واكتب جملة أو جملتين كاملة بكلامك.","«This text is about pennies» = too short ✗"],
+["Paraphrasing","Same meaning, your own words and structure. Change vocabulary and sentence form; keep the facts; cite the source.","نفس المعنى بكلماتك وتركيبك أنت، مع نفس الحقائق والتوثيق.",""],
+["Reporting verbs","argue · claim · suggest · state · believe (presenting a case) · agree · deny · doubt (reacting) · conclude · reveal · show","أفعال تنقل فيها كلام الكاتب. استخدمها بالماضي غالباً.","Text A argues that… / The author claimed that…"]]);
+order("g3st",[["c) Read the original text carefully and check any new or difficult vocabulary","اقرأ النص وافهم الكلمات الصعبة"],["d) Mark the key points by underlining or highlighting","حدد النقاط المهمة"],["b) Make notes of the key points, paraphrasing where possible","اكتب ملاحظات بكلامك"],["a) Write the summary from your notes, reorganising the structure if needed","اكتب الملخص من ملاحظاتك"],["e) Check the summary to ensure it is accurate and nothing important has been changed or lost","راجع إن ما ضاع شي مهم"]],"المراحل في الملف مخلوطة (a–e). رتّبها من 1 إلى 5:",()=>{});
+order("g3o",[["Summary of Text A and Text B (main ideas, objective)","أول شي: لخّص النصين"],["Synthesis: compare and contrast the main ideas","بعدها: قارن بينهم"],["Position: your thesis","آخر فقرة: رأيك"],["One reason supporting your thesis","مع سبب واحد"]],"رتّب أجزاء المقال:",()=>part(3,"o",2));
+quiz("g3q",[
+{q:"Where does your opinion belong?",ar:"وين تحط رأيك؟",o:["Only in the position paragraph","In the summary","In the synthesis","Everywhere"],a:0,w:"الرأي في Position بس"},
+{q:"Which sentence is a good summary of the penny text?",o:["This text is about pennies.","The 1943 copper penny is worth a lot. Copper was hard to get…","This text is about two very rare and valuable pennies: the 1943 copper penny and the 1955 double die penny.","I love old coins."],a:2,w:"جملة كاملة فيها الفكرة الرئيسية والنقاط المهمة بس"},
+{q:"Which belongs in a SYNTHESIS paragraph?",o:["Both texts agree that…, whereas…","I strongly believe that…","The author was born in 1970.","This is a great article."],a:0,w:"المقارنة: Both / whereas / however"},
+{q:"How many marks are for mechanics?",o:["5","2","4","1"],a:0,w:"Mechanics = 5 من 15"},
+{q:"How many reasons do you need for your position?",o:["One","Three","None","Five"],a:0,w:"سبب واحد يكفي"},
+{q:"Which is NOT allowed in a summary?",o:["Your own words","Main idea","Key points","Your opinion and background knowledge"],a:3,w:"الملخص بدون رأي ولا معلومات خارجية"}],()=>part(3,"q",2));
+written("w3",[{tag:"Q3 practice · 15 marks",q:"Summarize and synthesize Text A and Text B, then give your position supported by one reason.",ar:"اكتب المقال كامل هنا، بعدين قارن بالنموذج.",model:["<b>Summary.</b> Text A argues that online learning offers students greater flexibility, since they can study at their own pace, review recorded lectures and combine study with work or family duties. Text B claims that face-to-face classes are still important because students participate more, receive quicker feedback and form stronger relationships that increase motivation.","<b>Synthesis.</b> Both texts focus on what helps students succeed in their studies. However, while Text A emphasizes flexibility and access for working adults, Text B highlights interaction with teachers and classmates. In addition, Text A links online learning to higher completion rates, whereas Text B connects classroom learning to lower dropout rates.","<b>Position.</b> I believe that face-to-face classes are more effective for most university students because direct interaction with teachers provides immediate feedback, which helps students correct their mistakes quickly."],arx:"لاحظ: الملخص والمقارنة بدون رأي، وكلمات الربط (Both, However, while, whereas, In addition)، والرأي في الآخر مع سبب واحد (because…).",keys:["argues / claims","Both … However","while / whereas","I believe … because","one reason"]}]);
+
+/* ===== EXTRAS ===== */
+terms("t4a",[
+["1. Where they go","Usually at the start of a new sentence or clause, followed by a comma. They show how this clause relates to the previous one.","غالباً في بداية الجملة وبعدها فاصلة، وتبيّن علاقتها بالجملة اللي قبلها.","…to establish a clear correlation between these variables. Nevertheless, it has been argued that a relationship does exist."],
+["2. In the middle","They can also appear in the middle of a clause. Place them correctly to convey the meaning you intend.","ممكن تجي في نص الجملة، بس حطها في المكان الصح.","It has nevertheless been argued that a relationship does exist."],
+["3. Without → with","Without transitions it is not clear how the events are related. Adding them makes the text smoother and the relationships clearer.","بدونها ما يبان وش علاقة الأحداث ببعض. لما تضيفها يصير النص أوضح.","Germany invaded Poland on September 1, 1939. Consequently, France and the United Kingdom declared war on Germany. The Soviet Union initially worked with Germany in order to partition Poland. However, Germany invaded the Soviet Union in 1941."],
+["4. Do not overuse","Too many slow the text down and make it repetitive. Solution: simplify the text so fewer linking words are needed.","لا تكثر منها، تخلي النص بطيء ومكرر. الحل: بسّط الجملة.","The first and third experiments yielded positive results, while the outcomes of the second and fourth experiments were negative."],
+["5. Informal starts ✗","Plus → Moreover / Furthermore · So → Therefore · And → (delete) · Besides → Additionally","بدايات غير رسمية وبدائلها (من ملف Words & Phrases to avoid).",""]]);
+quiz("g4a",[
+{q:"The study involved 300 participants. ____, all participants completed a follow-up questionnaire.",o:["Plus","Furthermore","And","Besides"],a:1,w:"Furthermore"},
+{q:"The researchers obtained consent. ____, they kept personal information confidential.",o:["Besides","And","Plus","Additionally"],a:3,w:"Additionally"},
+{q:"The study was conducted in only one university. ____, the sample was mainly first-year students.",o:["So","Moreover","And","Plus"],a:1,w:"Moreover"},
+{q:"Online classes are flexible. ____, classroom learning offers faster feedback.",o:["In contrast","Therefore","Similarly","Moreover"],a:0,w:"تضاد = In contrast"},
+{q:"Text A supports exercise. ____, Text B recommends daily activity.",o:["However","Similarly","Consequently","Although"],a:1,w:"تشابه = Similarly"},
+{q:"France and the UK declared war on Germany ____ Germany invaded Poland.",o:["after","however","moreover","similarly"],a:0,w:"ترتيب زمني"}],()=>part(4,"a",3));
+terms("t4b",[
+["Formal verbs → meaning","adapt = modify · arise = occur · conduct = carry out · clarify = explain · demonstrate = show · determine = find · establish = found · generate = create · identify = pick out · imply = suggest · overcome = defeat · propose = suggest · undergo = experience · yield = produce","أفعال رسمية ومعناها البسيط (من ملف Academic Vocabulary).",""],
+["Reporting verbs","Presenting a case: argue, claim, consider, hypothesise, suggest, believe, state · Reacting: accept, admit, agree with, deny, doubt · Others: assume, conclude, discover, explain, maintain, reveal, show","أفعال النقل: تعرض رأي، أو ترد على رأي، أو غيرها. وتستخدمها بالماضي.","A: «I may have made a mistake» → A admitted that he might have made a mistake."],
+["Adverbs","Time: recently, currently, originally · Degree: particularly, significantly, highly · Manner: similarly, broadly. Avoid «fortunately», «remarkably».","ظروف أكاديمية. تجنّب اللي تبين رأيك.",""]]);
+quiz("g4b",[
+{q:"«The largest study was conducted in Finland.» conducted =",o:["carried out","stopped","imagined","paid"],a:0,w:"conduct = carry out"},
+{q:"«Both surveys yielded mixed results.» yielded =",o:["produced","hid","asked","gave up"],a:0,w:"yield = produce"},
+{q:"«The system underwent major changes.» underwent =",o:["experienced","avoided","started","refused"],a:0,w:"undergo = experience"},
+{q:"«His absence implies a lack of interest.» implies =",o:["suggests","proves","hides","denies"],a:0,w:"imply = suggest"},
+{q:"B: «I did not say that women make better doctors.» → B ____ saying that…",o:["denied","admitted","agreed","claimed"],a:0,w:"denied"},
+{q:"F: «After much research, I've found that allergies are becoming more common.» → F ____ that…",o:["concluded","doubted","denied","admitted"],a:0,w:"concluded"},
+{q:"G: «I think it unlikely that electric cars will replace conventional ones.» → G ____ that…",o:["doubted","agreed","concluded","proved"],a:0,w:"doubted"},
+{q:"D: «I support C's views on small firms.» → D ____ C's views.",o:["agreed with","denied","doubted","hypothesised"],a:0,w:"agreed with / supported"},
+{q:"Which sentence is most appropriate?",o:["The number of studies has a lot increasingly grown recently.","The number of studies has increased significantly in recent years.","The number of studies has highly increased.","Studies grew a lot."],a:1,w:"من ملف الأدفيربس: increased significantly"}],()=>part(4,"b",3));
+terms("t4c",[
+["Too informal","a bit → somewhat · a lot of → many/several · isn't → is not · kind of → somewhat · till → until/to · you → one","غير رسمي",""],
+["Too vague","stuff → belongings · thing → details/findings · a while → more than 30 years","غامض",""],
+["Too exaggerated","always/never → frequently/typically · perfect → ideal · really/so/super → important/crucial","مبالغ",""],
+["Too subjective","beautiful, great, horrible, boring → relevant, significant · obviously, naturally, of course → clearly","ذاتي",""],
+["Incorrect","literally → (delete) · would of → would have","خطأ شائع",""]]);
+quiz("g4c",[
+{q:"The interviews were ____ difficult to schedule.",o:["a bit","somewhat","kind of","sort of"],a:1,w:"somewhat"},
+{q:"____ studies have examined social media and academic performance.",o:["A lot of","Several","A couple of","Loads of"],a:1,w:"Several"},
+{q:"The study was conducted from 2008 ____ 2012.",o:["till","until","till to","up till"],a:1,w:"until"},
+{q:"____ clearly be seen that the intervention had a positive effect.",o:["You can","One can","You can easily","Ya can"],a:1,w:"One can"},
+{q:"A review of the literature identified several ____ studies.",o:["great","relevant","beautiful","awesome"],a:1,w:"relevant"},
+{q:"The intervention resulted in a ____ reduction in stress.",o:["super","substantial","really big","perfect"],a:1,w:"substantial"},
+{q:"Which is most appropriate in a critical evaluation?",o:["The study is brilliant but has a few problems.","The study is great but not perfect.","The study provides valuable evidence but has several methodological limitations.","The study is excellent, although weak."],a:2,w:"لغة مبنية على الأدلة"},
+{q:"Researchers ____ argue that…",o:["always","never","frequently","totally"],a:2,w:"always/never مبالغة"}],()=>part(4,"c",3));
+{const CH=["What is Academic Writing?","Assessing sources","Effective & Ineffective Questions","Title Case","Summarizing & Paraphrasing","Summary Rules","Transition Words","Abbreviations","Academic Vocabulary & Verbs","Words to avoid","Rewrite & Proofreading","What to Expect (Final)"];const ct=$("ctabs");ct.innerHTML=CH.map((n,i)=>`<button data-c="${i+1}"><b>${i+1}</b>${n.replace(/&/g,"&amp;")}</button>`).join("");const pick=c=>{ct.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.c==c));document.querySelectorAll(".cpanel").forEach(p=>p.classList.toggle("on",p.dataset.c==c))};ct.addEventListener("click",e=>{const b=e.target.closest("button");if(b)pick(b.dataset.c)});pick("1")}
+{const T=[
+{c:3,t:"Summarizing & Paraphrasing + Summary Rules",q:"Q3 · Summary <b>4</b> + Mechanics <b>5</b>",d:["حفظ مراحل الملخص الخمس بالترتيب","الملخص = الفكرة الرئيسية + النقاط المهمة للنصين، بدون رأي ولا تفاصيل","شروط إعادة الصياغة الأربعة (تركيب وكلمات مختلفة، نفس المعنى)"],p:[5,6]},
+{c:3,t:"Transition Words + Academic Vocabulary (reporting verbs)",q:"Q3 · Synthesis <b>4</b> + Position <b>2</b>",d:["كلمات المقارنة: Both · However · while · whereas · Similarly","أفعال النقل بالماضي: argued · claimed · suggested · stated","الرأي: جملة واضحة + سبب واحد (هنا بس تقول I believe)"],p:[7,9]},
+{c:3,t:"تدرّب على مقال Q3 كامل بالوقت",q:"Q3 · <b>15</b> من 40",d:["اكتب المقال التدريبي في 20 إلى 25 دقيقة","قارن بالجواب النموذجي وبالرّبرك","راجع الإملاء والترقيم: لا isn't ولا a lot ولا you"],go:"q3practice"},
+{c:1,t:"What is Academic Writing?",q:"Q1-A <b>4</b> · Q1-B · Q2-C <b>3</b> · Q2-E <b>1.5</b>",d:["حفظ الخصائص الخمس (IS) والثلاث (IS NOT) مع جملة شرح لكل وحدة","حفظ أمثلة قبل/بعد (a lot of → many، this thing → this phenomenon)","CRAAP وويكيبيديا والماضي البسيط والإنجليزي الأمريكي (تجي صح وخطأ)"],p:[1]},
+{c:2,t:"Effective & Ineffective Questions",q:"Q2-A · 6 أسئلة · <b>3</b>",d:["الفروق الخمسة بين ES و IS","تحويل السؤال غير الفعّال لفعّال (حدد: مين، وين، وش التأثير)"],p:[3]},
+{c:2,t:"Title Case Capitalization",q:"Q2-B · 6 عناوين · <b>3</b>",d:["متى تكبّر ومتى تصغّر","الفخاخ: كلمة 4 حروف (With)، بعد النقطتين، Self-Report، Is"],p:[4]},
+{c:2,t:"Rewrite & Proofreading",q:"Q2-C <b>3</b> · Q2-D <b>1.5</b>",d:["الأخطاء العشرة بأمثلتها","إعادة كتابة فقرة: شيل الشخصي والغامض والعاطفي"],p:[11]},
+{c:1,t:"Abbreviations",q:"Q1-D · 12 اختصار · <b>3</b>",d:["احفظ الـ 14 بالنقط والحروف الكبيرة بالضبط (BSc · e.g. · i.e. · et al.)"],p:[8]},
+{c:1,t:"Words & Phrases to avoid + Academic Vocabulary",q:"Q1-C <b>2</b> · Q2-C",d:["الأقسام الستة وبديل كل كلمة","مرادفات الأفعال الأكاديمية (conduct = carry out …)"],p:[10,9]},
+{c:1,t:"Assessing sources",q:"Q1-B · صح وخطأ",d:["الأسئلة السبعة عن المصدر","ويكيبيديا والمدونات بس بداية للبحث"],p:[2]},
+{c:0,t:"ليلة الاختبار: مراجعة سريعة",q:"كل الأسئلة",d:["مر على فخاخ الاختبار في Q1 و Q3","العب الألعاب اللي غلطت فيها مرة ثانية"],p:[12]}];
+let D={};try{D=JSON.parse(localStorage.getItem("awtodo")||"{}")}catch(e){}
+const CH=["","What is Academic Writing?","Assessing sources","Effective & Ineffective Questions","Title Case","Summarizing & Paraphrasing","Summary Rules","Transition Words","Abbreviations","Academic Vocabulary","Words to avoid","Rewrite & Proofreading","What to Expect"];
+const draw=()=>{$("tlist").innerHTML=T.map((x,i)=>`<label class="titem ${D[i]?"done":""}"><input type="checkbox" data-i="${i}" ${D[i]?"checked":""}><div><div class="tt">${i+1}. ${x.t}</div><div class="tq">🎯 ${x.q}</div><ul class="ar">${x.d.map(s=>`<li>${s}</li>`).join("")}</ul>${(x.p||[]).map(n=>`<button type="button" data-p="${n}">📂 ${CH[n]}</button> `).join("")}${x.go?`<button type="button" data-g="${x.go}">✍️ افتح التمرين</button>`:""}</div></label>`).join("");const n=T.filter((_,i)=>D[i]).length;$("tcount").textContent=n+" / "+T.length;$("tbar").style.width=(n/T.length*100)+"%"};
+$("tlist").addEventListener("change",e=>{const i=e.target.dataset.i;if(i==null)return;D[i]=e.target.checked;try{localStorage.setItem("awtodo",JSON.stringify(D))}catch(x){}draw()});
+$("tlist").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;e.preventDefault();if(b.dataset.p){const t=document.querySelector(`#ctabs button[data-c="${b.dataset.p}"]`);if(t)t.click();$("chapters").scrollIntoView({behavior:"smooth"})}else if(b.dataset.g){$(b.dataset.g).scrollIntoView({behavior:"smooth"})}});
+draw()}
+paint();
+
+function terms(id,list){$(id).innerHTML=list.map(t=>`<div class="term"><h4>${t[0]}</h4><p class="en">${t[1]}</p><p class="ar">${t[2]}</p>${t[3]?`<p class="ex">${t[3]}</p>`:""}</div>`).join("")}
+
+function quiz(id,rounds,onDone){const el=$(id);let i=0,h=3,score=0;
+function card(){let lock=false;const r=rounds[i];
+el.innerHTML=`<div class="ghud"><span>Question ${i+1} / ${rounds.length}</span><span>${"❤️".repeat(h)}${"🖤".repeat(3-h)}</span><span>+${score} XP</span></div><div class="gbar"><span style="width:${i/rounds.length*100}%"></span></div><div class="qbox"><div>${r.q}</div>${r.ar?`<div class="ar">${r.ar}</div>`:""}</div><div class="opts"></div><p class="fb ar"></p>`;
+const o=el.querySelector(".opts"),fb=el.querySelector(".fb");
+const ord=r.o.map((_,j)=>j);if(r.o.length>2)ord.sort(()=>Math.random()-.5);ord.forEach(j=>{const t=r.o[j];const b=document.createElement("button");b.textContent=t;b.onclick=()=>{if(lock)return;
+if(j===r.a){lock=true;b.classList.add("ok");score+=10;addXP(10);fb.className="fb ar g";fb.textContent="✓ +10 XP · "+r.w;const n=document.createElement("button");n.textContent=i<rounds.length-1?"Next · التالي":"Finish · خلصت";n.style.marginTop="10px";n.onclick=()=>{i++;i<rounds.length?card():end()};el.appendChild(n)}
+else{h--;b.classList.add("bad");b.disabled=true;fb.className="fb ar r";fb.textContent="✗ خسرت قلب. "+(r.hint||"فكر مرة ثانية.");el.querySelector(".ghud span:nth-child(2)").textContent="❤️".repeat(h)+"🖤".repeat(3-h);if(h<=0)lose()}};o.appendChild(b)})}
+function lose(){el.innerHTML=`<div class="won"><div class="disp" style="color:var(--red)">💀 Out of hearts</div><p class="ar" style="text-align:center">خلصت القلوب. راجع التعريفات فوق وجرب مرة ثانية.</p></div>`;const b=document.createElement("button");b.textContent="Retry · من جديد";b.onclick=()=>{i=0;h=3;score=0;card()};el.querySelector(".won").appendChild(b)}
+function end(){el.innerHTML=`<div class="won"><div class="disp">✓ Cleared! +${score} XP</div><p class="ar" style="text-align:center">خلصت هالجزء والقلوب الباقية: ${h}</p></div>`;const b=document.createElement("button");b.textContent="Play again · العب مرة ثانية";b.onclick=()=>{i=0;h=3;score=0;card()};el.querySelector(".won").appendChild(b);onDone&&onDone()}
+card()}
+
+function order(id,steps,prompt,onDone){const el=$(id);let pos=0;
+function draw(){el.innerHTML=`<p class="ar" style="margin:0 0 6px">${prompt}</p><div class="slots">${steps.map((s,k)=>`<div class="slot ${k<pos?"f":""}">${k<pos?(k+1)+". "+s[0]:(k+1)+". ?"}</div>`).join("")}</div><div class="pool"></div><p class="fb ar"></p>`;
+const pool=el.querySelector(".pool"),fb=el.querySelector(".fb");
+steps.map((s,k)=>[s,k]).filter(x=>x[1]>=pos).sort(()=>Math.random()-.5).forEach(([s,k])=>{const b=document.createElement("button");b.textContent=s[0];b.onclick=()=>{if(k===pos){pos++;addXP(10);if(pos===steps.length){draw();const f=el.querySelector(".fb");f.className="fb ar g";f.textContent="✓ ممتاز! الترتيب كامل صح.";const r=document.createElement("button");r.textContent="Again · مرة ثانية";r.onclick=()=>{pos=0;draw()};el.appendChild(r);onDone&&onDone()}else draw()}else{fb.className="fb ar r";fb.textContent="✗ مو هذي. تلميح: "+steps[pos][1]}};pool.appendChild(b)});
+if(pos===steps.length)pool.remove()}
+draw()}
+
+
+function written(id,items){$(id).innerHTML=items.map((x,k)=>`<div class="wq"><div class="tag">${x.tag}</div><p class="qq">${x.q}</p><p class="ar" style="margin:0;color:var(--mute)">${x.ar}</p>${x.pick?`<div class="opts" data-k="${k}">${x.pick.o.map((o,j)=>`<button data-j="${j}">${o}</button>`).join("")}</div><p class="fb ar"></p>`:""}<textarea aria-label="Your practice answer" placeholder="Write your answer here (practice)"></textarea><button class="sh" style="margin-top:8px">Show model answer · الجواب النموذجي</button><div class="model"><div>${x.model.map(l=>`<p class="en">${l}</p>`).join("")}</div><p class="ar" style="margin:8px 0 0">${x.arx}</p><div class="keys">${x.keys.map(t=>`<span>${t}</span>`).join("")}</div></div></div>`).join("");
+$(id).querySelectorAll(".wq").forEach((c,k)=>{const x=items[k];c.querySelector(".sh").onclick=()=>c.querySelector(".model").classList.toggle("on");
+if(x.pick){let done=false;const fb=c.querySelector(".fb");c.querySelectorAll(".opts button").forEach(b=>b.onclick=()=>{if(done)return;const j=+b.dataset.j;if(j===x.pick.a){done=true;b.classList.add("ok");addXP(10);fb.className="fb ar g";fb.textContent="✓ +10 XP · "+x.pick.w}else{b.classList.add("bad");b.disabled=true;fb.className="fb ar r";fb.textContent="✗ "+(x.pick.no||"فكر مرة ثانية")}})}})}
+
+}
+</script>
+</body>
+</html>
